@@ -1,4 +1,4 @@
-### 1. What is dirty read and write?
+## 1. What is dirty read and write?
   Dirty read and dirty write are concepts related to database transactions and concurrency control.
 
 ### **Dirty Read**
@@ -22,23 +22,22 @@ A dirty write occurs when one transaction overwrites data that has been modified
 
 # 2) What are non-repeatbale read and phantom reads?
 
-## **Non-repeatable Reads**
+### **Non-repeatable Reads**
 A non-repeatable read occurs when a transaction reads the same row of data multiple times and gets different values due to another concurrent transaction updating the data in between.
 
-Example:
+**Example:**
 Transaction A starts and reads a row:
-
 **sql:**
 ### SELECT balance FROM accounts WHERE account_id = 123;
 The balance is 100 when Transaction A reads it.
 
 Transaction B starts and updates the same row:
 **sql:**
-### UPDATE accounts SET balance = 120 WHERE account_id = 123;
+**UPDATE accounts SET balance = 120 WHERE account_id = 123;**
 
 Transaction A reads the same row again:
-sql:
-SELECT balance FROM accounts WHERE account_id = 123;
+**sql:**
+**SELECT balance FROM accounts WHERE account_id = 123;**
 
 Now, the balance is 120 instead of 100 due to Transaction B's update.
 
