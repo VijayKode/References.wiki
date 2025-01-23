@@ -41,3 +41,23 @@ Transaction A reads the same row again:
 Now, the balance is 120 instead of 100 due to Transaction B's update.
 
 In this case, **Transaction A saw different values for the same data, which is a non-repeatable read**. This can cause problems, as the data that was initially read is no longer valid.
+
+### Phantom Reads
+A phantom read occurs when a **transaction reads a set of rows based on a query condition, but a concurrent transaction inserts, deletes, or updates rows that affect the query result.** The set of rows that a transaction works with changes after the transaction has already started.
+
+**Example:**
+Transaction A starts and runs a query:
+**sql:**
+**SELECT * FROM accounts WHERE balance > 100;**
+The query returns 3 rows: account_id = 1, 2, 3.
+
+Transaction B starts and inserts a new row that matches the condition:
+**sql:**
+**INSERT INTO accounts (account_id, balance) VALUES **(4, 150)**;**
+
+Transaction A runs the same query again:
+**sql:**
+**SELECT * FROM accounts WHERE balance > 100;**
+Now the query returns 4 rows: account_id = **1, 2, 3, and 4**, because Transaction B inserted a new row that meets the condition.
+
+In this case, Transaction A saw "**phantom" rows that didn't exist** when it originally executed the query. This can cause inconsistencies in operations like aggregation or report generation.
