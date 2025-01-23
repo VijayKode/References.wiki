@@ -12,7 +12,7 @@ A dirty read occurs when a transaction reads data that has been modified by anot
 ### **Problem:**
 Dirty reads can cause inconsistencies because one transaction is acting on uncommitted changes made by another transaction.
 
-## **Dirty Write**
+### **Dirty Write**
 A dirty write occurs when one transaction overwrites data that has been modified by another transaction but has not yet been committed. This can lead to data corruption if one of the transactions rolls back.
 
 ### **Example of Dirty Write:**
@@ -30,7 +30,7 @@ A non-repeatable read occurs when a transaction reads the same row of data multi
 **Example:**
 Transaction A starts and reads a row:
 **sql:**
-### SELECT balance FROM accounts WHERE account_id = 123;
+**SELECT balance FROM accounts WHERE account_id = 123;**
 The balance is 100 when Transaction A reads it.
 
 Transaction B starts and updates the same row:
