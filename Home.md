@@ -9,9 +9,6 @@ A dirty read occurs when a transaction reads data that has been modified by anot
 * **Transaction B** reads the updated value from the row.
 * If Transaction A rolls back the update, the data read by Transaction B is no longer valid.
 
-### **Problem:**
-Dirty reads can cause inconsistencies because one transaction is acting on uncommitted changes made by another transaction.
-
 ### **Dirty Write**
 A dirty write occurs when one transaction overwrites data that has been modified by another transaction but has not yet been committed. This can lead to data corruption if one of the transactions rolls back.
 
