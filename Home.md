@@ -19,3 +19,27 @@ A dirty write occurs when one transaction overwrites data that has been modified
 * **Transaction A** updates a row in the database but does not commit the change.
 * **Transaction B** writes to the same row without considering Transaction A's changes.
 * If either transaction rolls back, the resulting data may be inconsistent.
+
+# 2) What are non-repeatbale read and phantom reads?
+
+## **Non-repeatable Reads**
+A non-repeatable read occurs when a transaction reads the same row of data multiple times and gets different values due to another concurrent transaction updating the data in between.
+
+Example:
+Transaction A starts and reads a row:
+
+**sql:**
+### SELECT balance FROM accounts WHERE account_id = 123;
+The balance is 100 when Transaction A reads it.
+
+Transaction B starts and updates the same row:
+**sql:**
+### UPDATE accounts SET balance = 120 WHERE account_id = 123;
+
+Transaction A reads the same row again:
+sql:
+SELECT balance FROM accounts WHERE account_id = 123;
+
+Now, the balance is 120 instead of 100 due to Transaction B's update.
+
+In this case, **Transaction A saw different values for the same data, which is a non-repeatable read**. This can cause problems, as the data that was initially read is no longer valid.
