@@ -15,10 +15,12 @@ Dirty reads can cause inconsistencies because one transaction is acting on uncom
 ## **Dirty Write**
 A dirty write occurs when one transaction overwrites data that has been modified by another transaction but has not yet been committed. This can lead to data corruption if one of the transactions rolls back.
 
-## **Example of Dirty Write:**
+### **Example of Dirty Write:**
 * **Transaction A** updates a row in the database but does not commit the change.
 * **Transaction B** writes to the same row without considering Transaction A's changes.
 * If either transaction rolls back, the resulting data may be inconsistent.
+
+***
 
 # 2) What are non-repeatbale read and phantom reads?
 
