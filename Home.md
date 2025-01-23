@@ -1,5 +1,5 @@
 ### 1. what is dirty read and write?
-  Dirty read and dirty write are concepts related to database transactions and concurrency control. Here's an explanation:
+  Dirty read and dirty write are concepts related to database transactions and concurrency control.
 
 ### **Dirty Read**
 A dirty read occurs when a transaction reads data that has been modified by another transaction but has not yet been committed. If the modifying transaction rolls back, the data read by the first transaction becomes invalid or "dirty."
@@ -12,10 +12,10 @@ A dirty read occurs when a transaction reads data that has been modified by anot
 ### **Problem:**
 Dirty reads can cause inconsistencies because one transaction is acting on uncommitted changes made by another transaction.
 
-Dirty Write
+## **Dirty Write**
 A dirty write occurs when one transaction overwrites data that has been modified by another transaction but has not yet been committed. This can lead to data corruption if one of the transactions rolls back.
 
-Example of Dirty Write:
-Transaction A updates a row in the database but does not commit the change.
-Transaction B writes to the same row without considering Transaction A's changes.
-If either transaction rolls back, the resulting data may be inconsistent.
+## **Example of Dirty Write:**
+* **Transaction A** updates a row in the database but does not commit the change.
+* **Transaction B** writes to the same row without considering Transaction A's changes.
+* If either transaction rolls back, the resulting data may be inconsistent.
