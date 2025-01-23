@@ -1,4 +1,4 @@
-### 1. what is dirty read and write?
+### 1. What is dirty read and write?
   Dirty read and dirty write are concepts related to database transactions and concurrency control.
 
 ### **Dirty Read**
