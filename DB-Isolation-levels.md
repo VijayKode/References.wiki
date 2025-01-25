@@ -3,7 +3,7 @@ Database isolation levels control the visibility of transactions to other concur
 ## 1. Read Uncommitted
 Description: Allows a transaction to read data that has not yet been committed by other transactions. This means dirty reads are possible.
 
-### Issues:
+**Issues:**
 * **Dirty Reads:** Reading uncommitted changes made by another transaction.
 * **Non-Repeatable Reads:** Subsequent reads of the same data may return different results.
 * **Phantom Reads:** New rows can appear when re-reading the same query.
