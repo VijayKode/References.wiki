@@ -22,7 +22,7 @@ A dirty write occurs when one transaction overwrites data that has been modified
 # 2) What are non-repeatbale read and phantom reads?
 
 ### **Non-repeatable Reads**
-A non-repeatable read occurs when a transaction reads the same row of data multiple times and gets different values due to another concurrent transaction updating the data in between.
+A non-repeatable read occurs when a transaction reads the **same row of data** multiple times and gets different values due to another concurrent transaction updating the data in between.
 
 **Example:**
 Transaction A starts and reads a row:
