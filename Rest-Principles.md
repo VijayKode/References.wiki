@@ -21,7 +21,7 @@ The server (backend API) fetches restaurant data from the database and sends a r
 
 If Apis are designed without contracts, both be and fe (just based on be model), any properties name change in BE model has to changed in FE, leading to tight coupling.If they are designed usings contract its Be responsibility to map properly to contract model, when a name change occurs.
 
-## 2.Statelessness
+## 2. Statelessness
 
 The statelessness principle in REST means that each request from the client to the server must contain all the information needed for the server to understand and process the request. The server does not store any state between requests. In REST, there is no concept of session persistence on the server side.
 
