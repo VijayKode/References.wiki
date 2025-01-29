@@ -4,10 +4,10 @@
 ## 1. Client-Server Architecture
 **Explanation:**
 
-The client and server are separate systems that communicate over a network.
-The client is responsible for the user interface and user experience.
-The server handles business logic, data storage, and processing.
-This separation allows each to evolve independently.
+* The client and server are separate systems that communicate over a network.
+* The client is responsible for the user interface and user experience.
+* The server handles business logic, data storage, and processing.
+* This separation allows each to evolve independently.
 
 **Example:**
 Imagine an online food delivery app.
