@@ -26,11 +26,11 @@ If Apis are designed without contracts, both be and fe (just based on be model),
 The statelessness principle in REST means that each request from the client to the server must contain all the information needed for the server to understand and process the request. The server does not store any state between requests. In REST, there is no concept of session persistence on the server side.
 
 **Key Points:**
-### Every request is independent:
+*** Every request is independent:**
 Each HTTP request must contain enough information (headers, body, etc.) to be understood by the server, without the server needing to rely on any stored state from previous requests.
 
-### No server-side session storage:
+*** No server-side session storage:**
 The server should not store any information about the client's state (such as session information) between requests. This means that the server doesn't remember previous interactions, and each request should be self-contained.
 
-### All client state is maintained by the client:
+*** All client state is maintained by the client:**
 If any state needs to be maintained (e.g., user authentication or data being worked on), it should be maintained on the client side, and sent with each request as necessary (e.g., through HTTP headers, cookies, or in the request body).
