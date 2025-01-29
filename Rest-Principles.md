@@ -35,3 +35,27 @@ The server should not store any information about the client's state (such as se
 
 **All client state is maintained by the client:**
 If any state needs to be maintained (e.g., user authentication or data being worked on), it should be maintained on the client side, and sent with each request as necessary (e.g., through HTTP headers, cookies, or in the request body).
+
+## 3. Cacheability
+**Explanation:**
+
+**Server Responses should specify whether they can be cached.**
+**Caching improves performance by reducing redundant requests to the server.**
+
+**How Cacheability Works in REST:**
+**Cache-Control Headers:**
+The server can specify caching rules using HTTP headers like Cache-Control, Expires, or ETag. These headers inform the client (browser) and intermediate caches (e.g., CDNs, proxy servers) whether the response can be cached and how long it should be stored.
+
+**Cache-Control:** This header defines caching directives (e.g., public, private, max-age, etc.).
+**Expires:** Specifies the date and time after which the response is considered stale.
+**ETag and If-None-Match:** Used to implement conditional caching, allowing the client to only fetch the data if it has changed.
+
+**Storing Cacheable Responses:**
+If a response is marked as cacheable, the client (browser) can store the response and reuse it in subsequent requests without needing to hit the server again. This is especially useful for static resources (e.g., images, CSS, JavaScript files) or data that doesn't change frequently.
+
+**Conditional Requests:**
+If the data might have changed, the client can send a conditional request with headers like **If-Modified-Since** or **If-None-Match** to ask the server if the cached data is still valid. If the data hasn't changed, the server can return a **304** Not Modified response, saving bandwidth and reducing server load.
+
+<img width="483" alt="image" src="https://github.com/user-attachments/assets/23690363-d5c9-4703-9a94-5fa3d073499a" />
+
+
