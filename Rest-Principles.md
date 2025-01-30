@@ -189,6 +189,32 @@ The server dynamically provides navigation links only for actions relevant to th
 Clients discover available operations through the response, instead of relying on fixed API documentation.
 
 ***
+# 5. Layered System
+The Layered System principle in REST refers to the idea that the architecture can be broken down into multiple layers, each responsible for different aspects of the system’s functionality. These layers can include intermediaries like load balancers, proxies, and security layers that perform tasks like routing, authentication, and caching. This separation into layers offers several benefits, such as flexibility, scalability, and security.
+
+**How it works:**
+Client: The client interacts with the API, but it doesn't need to know if it's communicating directly with the backend server or an intermediary. The client just sends a request to the API.
+
+Intermediary layers: Between the client and the backend server, there can be one or more layers that process requests and responses. These could be load balancers, API gateways, firewalls, or caching servers.
+
+**Backend server:** The backend server processes the request, interacts with the database or other services, and returns a response.
+
+**Key Benefits:**
+Scalability:
+By using load balancers or proxies, the system can handle more clients or requests without changing the client interface. Each layer can be scaled independently (e.g., adding more servers in the backend layer).
+
+Security:
+Intermediary layers like API gateways or firewalls can enforce security policies (e.g., rate limiting, authentication) before the request reaches the backend server.
+
+Modularity:
+Changes or updates to one layer (e.g., database layer or caching layer) don't affect the client or other layers.
+
+Maintainability:
+Since responsibilities are split across different layers, the system is easier to maintain and troubleshoot. If one layer fails, the others may still work fine.
+
+**Client -> Api Gateway -> Load Balancer -> Backend service -> DataBase **
+
+
 
 
 
