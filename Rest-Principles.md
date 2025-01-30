@@ -120,6 +120,59 @@ Every resource (e.g., user data, product information) is identified by a unique 
 
 <img width="295" alt="image" src="https://github.com/user-attachments/assets/7d2e977d-85da-40b3-9f00-a869985f94db" />
 
+### 2. Standardized Methods.
+
+HTTP methods (GET, POST, PUT, DELETE, etc.) are used to perform operations on resources. These methods should be used consistently for actions like:
+**GET:** Retrieve a resource.
+**POST:** Create a new resource.
+**PUT:** Update an existing resource.
+**DELETE:** Remove a resource.
+
+This uniformity makes it easier for clients and servers to understand/predict the interactions
+
+### 3. Representation of Resources:
+
+Resources can have multiple representations (e.g., JSON, XML). When a client requests a resource, it receives a representation, which is a snapshot of the resource at a specific point in time.
+The representation is not tied to the internal structure of the resource. The client may not know the server’s data structure but only the format provided in the response.
+
+**1️⃣ Do Use Standardized Formats for Representation:**
+Use standard formats such as JSON or XML for the resource representation to ensure interoperability across systems, avoid un-recognized formats.
+
+**2️⃣ Do Use HTTP Headers for Content Negotiation:**
+Use HTTP headers (like Accept and Content-Type) for content negotiation to allow the client and server to decide the format for the request and response.
+Example: Accept: application/json and Content-Type: application/json. 
+Avoid hardcoding the content type in the URL or response.
+Example: /users.json, /products.xml.
+
+**3️⃣ Do Include All Relevant Data in the Representation:**
+
+Provide all the necessary fields in the representation so that the client can interact with the resource effectively.
+Example: A full user profile response should include fields like id, name, email, and address.
+
+Avoid providing incomplete or irrelevant data that leaves the client unsure of how to interact with the resource.
+Example: Only returning id and omitting necessary data like name or email.
+
+**4️⃣ Do Use Hypermedia Links for Navigation (HATEOAS)**
+
+Provide hypermedia links in the response to guide the client on further actions or related resources (HATEOAS) this helps client not to hardcode urls.
+
+**5️⃣ Do Ensure Consistency in Resource Representations:**
+
+Keep your representations consistent **across similar resource types**. All user data should have the same structure across the system.
+Example: Ensure that every response for a user always includes id, name, email, and _links.
+
+Avoid inconsistency in the data structure or representation of resources.
+Example: Returning different fields for id and name in one request, and returning them as userId and fullName in another.
+
+**6️⃣ Do Use Proper Status Codes to Indicate Success or Failure**
+
+
+
+
+
+
+
+
 
 
 
