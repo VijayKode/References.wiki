@@ -67,7 +67,7 @@ Ensures that the client-server interaction is simplified, standardized, and cons
 * Stateless Interaction.
 * Hypermedia as the engine of Application State (HATEOS).
 
-### Resource Identification:
+### 1️⃣ Resource Identification
 Every resource (e.g., user data, product information) is identified by a unique URI (Uniform Resource Identifier). This means each resource is accessible by a fixed URL, and its identity is clearly defined.
 
 **What are do's and dont's acc to Resource Identification?**
@@ -120,7 +120,7 @@ Every resource (e.g., user data, product information) is identified by a unique 
 
 <img width="295" alt="image" src="https://github.com/user-attachments/assets/7d2e977d-85da-40b3-9f00-a869985f94db" />
 
-### 2. Standardized Methods.
+### 2️⃣ Standardized Methods
 
 HTTP methods (GET, POST, PUT, DELETE, etc.) are used to perform operations on resources. These methods should be used consistently for actions like:
 **GET:** Retrieve a resource.
@@ -130,7 +130,7 @@ HTTP methods (GET, POST, PUT, DELETE, etc.) are used to perform operations on re
 
 This uniformity makes it easier for clients and servers to understand/predict the interactions
 
-### 3. Representation of Resources:
+### 3️⃣. Representation of Resources
 
 Resources can have multiple representations (e.g., JSON, XML). When a client requests a resource, it receives a representation, which is a snapshot of the resource at a specific point in time.
 The representation is not tied to the internal structure of the resource. The client may not know the server’s data structure but only the format provided in the response.
