@@ -73,8 +73,9 @@ Every resource (e.g., user data, product information) is identified by a unique 
 **What should not ne done acc to Resource Identification?**
 **Exposing Internal Database Structure in Response:** The response representation should be independent of the internal database schema. If your API exposes raw database tables or fields, it can cause issues when the database structure changes.
 
-<img width="361" alt="image" src="https://github.com/user-attachments/assets/8901b987-f691-4b6c-9c07-ebfb51f527e4" /> 
-<img width="365" alt="image" src="https://github.com/user-attachments/assets/e234ebf0-b654-423a-87a5-f224aa6fd04f" />
+<img width="349" alt="image" src="https://github.com/user-attachments/assets/4e19934b-9c6a-4dfb-af37-16249cbf5099" />
+<img width="335" alt="image" src="https://github.com/user-attachments/assets/79650800-a8e2-4b31-bc3a-f6af92deb256" />
+
 
 
 
