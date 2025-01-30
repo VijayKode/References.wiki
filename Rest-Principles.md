@@ -58,4 +58,20 @@ If the data might have changed, the client can send a conditional request with h
 
 <img width="483" alt="image" src="https://github.com/user-attachments/assets/23690363-d5c9-4703-9a94-5fa3d073499a" />
 
+## 4. The Uniform Interface -Game Changer
+
+Ensures that the client-server interaction is simplified, standardized, and consistent, making it easier to understand and implement. It discuss about 5 important concepts.
+* Resource Identification.
+* Standardized Methods.
+* Representation of Resources.
+* Stateless Interaction.
+* Hypermedia as the engine of Application State (HATEOS).
+
+
+
+ 
+
+
+
+
 
