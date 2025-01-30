@@ -236,7 +236,7 @@ document.getElementById("weather").innerText = "Temperature: 28°C";
 
 ***
 
-## Richardson Maturity Model (RMM) - Summary
+#  Richardson Maturity Model (RMM) - Summary
 
 1️⃣ Level 0 - Swamp of POX
 
