@@ -70,24 +70,55 @@ Ensures that the client-server interaction is simplified, standardized, and cons
 ### Resource Identification:
 Every resource (e.g., user data, product information) is identified by a unique URI (Uniform Resource Identifier). This means each resource is accessible by a fixed URL, and its identity is clearly defined.
 
-**What should not ne done acc to Resource Identification?**
+**What are do's and dont's acc to Resource Identification?**
+**1️⃣ Using Meaningful and Stable URIs**
 
-**1. Exposing Internal Database Structure in Response:** The response representation should be independent of the internal database schema. If your API exposes raw database tables or fields, it can cause issues when the database structure changes.
+✅ Correct: Use clear and meaningful URIs that represent resources.
+❌ Incorrect: Use ambiguous or temporary URIs.
 
-<img width="349" alt="image" src="https://github.com/user-attachments/assets/4e19934b-9c6a-4dfb-af37-16249cbf5099" />
-<img width="335" alt="image" src="https://github.com/user-attachments/assets/79650800-a8e2-4b31-bc3a-f6af92deb256" />
+<img width="332" alt="image" src="https://github.com/user-attachments/assets/0fc96b67-e483-4cb4-932f-ed01611dd3b6" />
 
-**2. Returning All Fields by Default (Overfetching):**  The API should return only the necessary fields, not everything in the resource.
+**2️⃣ Keeping Resource Names Nouns, Not Verbs**
 
-<img width="326" alt="image" src="https://github.com/user-attachments/assets/90fbd453-5562-4639-ac6b-427f8caa8975" />
-<img width="318" alt="image" src="https://github.com/user-attachments/assets/9f124756-767a-47e1-abf2-35660bec1af1" />
+✅ Correct: Use nouns to represent resources.
+❌ Incorrect: Use verbs in the URI.
 
-**3. Not Supporting Multiple Representations (JSON, XML, etc.):** A good API should allow clients to request different representations (e.g., JSON, XML) using the Accept header.
+<img width="293" alt="image" src="https://github.com/user-attachments/assets/66893df3-b7ce-4f8b-a563-5113cba914d6" />
 
-<img width="289" alt="image" src="https://github.com/user-attachments/assets/7e6ace6b-37d4-4c0c-8aac-baab030e08a8" />
-<img width="326" alt="image" src="https://github.com/user-attachments/assets/71cb5ff3-9768-4f45-a82e-bc170955456a" />
-<img width="307" alt="image" src="https://github.com/user-attachments/assets/4027e3ad-f17e-44e1-a779-db2c5de547e8" />
+**3️⃣ Avoiding Endpoint Versioning in the Query String**
 
+✅ Correct: Use versioning in the path if needed.
+❌ Incorrect: Pass version as a query parameter.
+
+<img width="285" alt="image" src="https://github.com/user-attachments/assets/097eaa8f-b588-4bf2-bc54-f3645e86d9db" />
+
+**4️⃣ Avoiding IDs in Resource Names:**
+
+✅ Correct: Use singular or plural nouns without IDs in the collection name.
+❌ Incorrect: Include IDs in the resource name.
+
+<img width="281" alt="image" src="https://github.com/user-attachments/assets/92ccd085-45fb-44fb-aace-d980b8fa1325" />
+
+**5️⃣ Using Hierarchical Structure for Related Resources**
+
+✅ Correct: Use nested resources for relationships but dont go too deep nesting, kerp endpoint as simple as possible
+❌ Incorrect: Use query parameters for hierarchy.
+
+<img width="269" alt="image" src="https://github.com/user-attachments/assets/32709bfe-f371-423e-b34c-27e3445b8cdf" />
+
+**6️⃣ Using Plural for Collections**
+
+✅ Correct: Use plural nouns for collections.
+❌ Incorrect: Use singular nouns for collections.
+
+<img width="334" alt="image" src="https://github.com/user-attachments/assets/6819da46-c998-4198-867c-9ed1f5304501" />
+
+**7️⃣ Avoiding File Extensions in URLs**
+
+✅ Correct: Use content negotiation (Accept header).
+❌ Incorrect: Include file extensions in the URL.
+
+<img width="295" alt="image" src="https://github.com/user-attachments/assets/7d2e977d-85da-40b3-9f00-a869985f94db" />
 
 
 
