@@ -166,7 +166,7 @@ Example: Returning different fields for id and name in one request, and returnin
 
 **6️⃣ Do Use Proper Status Codes to Indicate Success or Failure**
 
-### 3. Hypermedia as the engine of Application State (HATEOS).
+### 4. Hypermedia as the engine of Application State (HATEOS).
 * The API should include links inside responses to help the client navigate the system dynamically.
 * Instead of hardcoding API paths, the client follows links provided by the server.
 
