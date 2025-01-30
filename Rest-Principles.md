@@ -130,7 +130,7 @@ HTTP methods (GET, POST, PUT, DELETE, etc.) are used to perform operations on re
 
 This uniformity makes it easier for clients and servers to understand/predict the interactions
 
-### 3️⃣. Representation of Resources
+### 3️⃣ Representation of Resources
 
 Resources can have multiple representations (e.g., JSON, XML). When a client requests a resource, it receives a representation, which is a snapshot of the resource at a specific point in time.
 The representation is not tied to the internal structure of the resource. The client may not know the server’s data structure but only the format provided in the response.
@@ -166,7 +166,7 @@ Example: Returning different fields for id and name in one request, and returnin
 
 **6️⃣ Do Use Proper Status Codes to Indicate Success or Failure**
 
-### 4. Hypermedia as the engine of Application State (HATEOS).
+### 4️⃣ Hypermedia as the engine of Application State (HATEOS).
 * The API should include links inside responses to help the client navigate the system dynamically.
 * Instead of hardcoding API paths, the client follows links provided by the server.
 
