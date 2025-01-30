@@ -234,6 +234,36 @@ GET /weather-widget.js
 **Response:**
 document.getElementById("weather").innerText = "Temperature: 28°C";
 
+***
+
+## Richardson Maturity Model (RMM) - Summary
+
+1️⃣ Level 0 - Swamp of POX
+
+Uses HTTP as a transport mechanism but behaves like RPC (Remote Procedure Call).
+Only POST requests are used, and URLs act like function calls (e.g., POST /getUserData).
+No concept of resources or proper HTTP methods.
+
+2️⃣ Level 1 - Resources
+
+Introduces resource-based URIs (e.g., /users/123).
+Still relies on a single HTTP method (POST or GET) for all actions.
+Example: POST /users/123/getOrders instead of using proper HTTP methods.
+
+3️⃣ Level 2 - HTTP Methods & Status Codes
+
+Proper use of HTTP verbs (GET, POST, PUT, DELETE) for CRUD operations.
+Uses meaningful HTTP status codes (e.g., 200 OK, 404 Not Found).
+Example: GET /orders/101 to fetch an order, DELETE /orders/101 to cancel it.
+
+4️⃣ Level 3 - HATEOAS (Hypermedia As The Engine Of Application State)
+
+API responses include hyperlinks guiding the client on possible next actions.
+Clients discover API behavior dynamically, reducing dependency on hardcoded URLs.
+Example: GET /orders/101 returns order details along with links to cancel or track the order.
+At Level 3, the API is fully RESTful, self-descriptive, and easy to evolve without breaking clients. 🚀
+
+
 
 
 
