@@ -68,12 +68,14 @@ Ensures that the client-server interaction is simplified, standardized, and cons
 * Hypermedia as the engine of Application State (HATEOS).
 
 ### 1️⃣ Resource Identification
-Every resource (e.g., user data, product information) is identified by a unique URI (Uniform Resource Identifier). This means each resource is accessible by a fixed URL, and its identity is clearly defined.
+Every resource (e.g., user data, product information) is identified by a unique URI (Uniform Resource Identifier). This means each resource is accessible by a fixed URL, and its identity is clearly defined. 
 
 **What are do's and dont's acc to Resource Identification?**
 **1️⃣ Using Meaningful and Stable URIs**
 
 ✅ Correct: Use clear and meaningful URIs that represent resources.
+* Generally actual DB id sequences should not ne exposed by API, instead we can use some UUIDs.
+* Ids should should be used as path variables not as query params.
 ❌ Incorrect: Use ambiguous or temporary URIs.
 
 <img width="332" alt="image" src="https://github.com/user-attachments/assets/0fc96b67-e483-4cb4-932f-ed01611dd3b6" />
