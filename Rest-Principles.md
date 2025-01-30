@@ -216,6 +216,24 @@ Since responsibilities are split across different layers, the system is easier t
 
 **Client -> Api Gateway -> Load Balancer -> Backend service -> DataBase**
 
+***
+
+# 6. Code-on-Demand (Optional)
+
+**Explanation:**
+
+* The server can send executable code to the client to extend functionality.
+* Mostly used in web applications that load scripts dynamically.
+
+**Example:**
+A weather API provides a JavaScript snippet that displays the current temperature in a widget.
+
+**Request :**
+GET /weather-widget.js
+
+**Response:**
+document.getElementById("weather").innerText = "Temperature: 28°C";
+
 
 
 
