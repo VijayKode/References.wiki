@@ -214,7 +214,7 @@ Changes or updates to one layer (e.g., database layer or caching layer) don't af
 **Maintainability:**
 Since responsibilities are split across different layers, the system is easier to maintain and troubleshoot. If one layer fails, the others may still work fine.
 
-**Client -> Api Gateway -> Load Balancer -> Backend service -> DataBase **
+**Client -> Api Gateway -> Load Balancer -> Backend service -> DataBase**
 
 
 
