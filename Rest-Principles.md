@@ -71,6 +71,7 @@ Ensures that the client-server interaction is simplified, standardized, and cons
 Every resource (e.g., user data, product information) is identified by a unique URI (Uniform Resource Identifier). This means each resource is accessible by a fixed URL, and its identity is clearly defined.
 
 **What should not ne done acc to Resource Identification?**
+
 **Exposing Internal Database Structure in Response:** The response representation should be independent of the internal database schema. If your API exposes raw database tables or fields, it can cause issues when the database structure changes.
 
 <img width="349" alt="image" src="https://github.com/user-attachments/assets/4e19934b-9c6a-4dfb-af37-16249cbf5099" />
