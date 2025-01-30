@@ -67,6 +67,10 @@ Ensures that the client-server interaction is simplified, standardized, and cons
 * Stateless Interaction.
 * Hypermedia as the engine of Application State (HATEOS).
 
+### Resource Identification.
+
+
+
 
 
  
