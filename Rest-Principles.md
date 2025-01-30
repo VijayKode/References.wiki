@@ -166,6 +166,20 @@ Example: Returning different fields for id and name in one request, and returnin
 
 **6️⃣ Do Use Proper Status Codes to Indicate Success or Failure**
 
+### 3. Hypermedia as the engine of Application State (HATEOS).
+* The API should include links inside responses to help the client navigate the system dynamically.
+* Instead of hardcoding API paths, the client follows links provided by the server.
+
+**Does hateos say every response should contain links all services a server expose?**
+
+**No,** HATEOAS (Hypermedia as the Engine of Application State) does not say that every response must contain links to all services that a server exposes. Instead, it means that the API should provide relevant links within responses to guide the client **on what actions can be performed next.**
+
+**What HATEOAS Actually Means:**
+The client does not need to hardcode API URLs. Instead, it follows links provided by the server.
+The server dynamically provides navigation links only for actions relevant to that resource.
+Clients discover available operations through the response, instead of relying on fixed API documentation.
+
+
 
 
 
