@@ -72,10 +72,24 @@ Every resource (e.g., user data, product information) is identified by a unique 
 
 **What should not ne done acc to Resource Identification?**
 
-**Exposing Internal Database Structure in Response:** The response representation should be independent of the internal database schema. If your API exposes raw database tables or fields, it can cause issues when the database structure changes.
+**1. Exposing Internal Database Structure in Response:** The response representation should be independent of the internal database schema. If your API exposes raw database tables or fields, it can cause issues when the database structure changes.
 
 <img width="349" alt="image" src="https://github.com/user-attachments/assets/4e19934b-9c6a-4dfb-af37-16249cbf5099" />
 <img width="335" alt="image" src="https://github.com/user-attachments/assets/79650800-a8e2-4b31-bc3a-f6af92deb256" />
+
+**2. Returning All Fields by Default (Overfetching):**  The API should return only the necessary fields, not everything in the resource.
+
+<img width="326" alt="image" src="https://github.com/user-attachments/assets/90fbd453-5562-4639-ac6b-427f8caa8975" />
+<img width="318" alt="image" src="https://github.com/user-attachments/assets/9f124756-767a-47e1-abf2-35660bec1af1" />
+
+**3. Not Supporting Multiple Representations (JSON, XML, etc.):** A good API should allow clients to request different representations (e.g., JSON, XML) using the Accept header.
+
+<img width="289" alt="image" src="https://github.com/user-attachments/assets/7e6ace6b-37d4-4c0c-8aac-baab030e08a8" />
+<img width="326" alt="image" src="https://github.com/user-attachments/assets/71cb5ff3-9768-4f45-a82e-bc170955456a" />
+<img width="307" alt="image" src="https://github.com/user-attachments/assets/4027e3ad-f17e-44e1-a779-db2c5de547e8" />
+
+
+
 
 
 
