@@ -21,6 +21,8 @@ The server (backend API) fetches restaurant data from the database and sends a r
 
 If Apis are designed without contracts, both be and fe (just based on be model), any properties name change in BE model has to changed in FE, leading to tight coupling.If they are designed usings contract its Be responsibility to map properly to contract model, when a name change occurs.
 
+***
+
 ## 2. Statelessness
 
 The statelessness principle in REST means that each request from the client to the server must contain all the information needed for the server to understand and process the request. The server does not store any state between requests. In REST, there is no concept of session persistence on the server side.
@@ -35,6 +37,8 @@ The server should not store any information about the client's state (such as se
 
 **All client state is maintained by the client:**
 If any state needs to be maintained (e.g., user authentication or data being worked on), it should be maintained on the client side, and sent with each request as necessary (e.g., through HTTP headers, cookies, or in the request body).
+
+***
 
 ## 3. Cacheability
 **Explanation:**
@@ -58,6 +62,8 @@ If the data might have changed, the client can send a conditional request with h
 
 <img width="483" alt="image" src="https://github.com/user-attachments/assets/23690363-d5c9-4703-9a94-5fa3d073499a" />
 
+***
+
 ## 4. The Uniform Interface -Game Changer
 
 Ensures that the client-server interaction is simplified, standardized, and consistent, making it easier to understand and implement. It discuss about 5 important concepts.
@@ -76,6 +82,7 @@ Every resource (e.g., user data, product information) is identified by a unique 
 ✅ Correct: Use clear and meaningful URIs that represent resources.
 * Generally actual DB id sequences should not ne exposed by API, instead we can use some UUIDs.
 * Ids should should be used as path variables not as query params.
+
 ❌ Incorrect: Use ambiguous or temporary URIs.
 
 <img width="332" alt="image" src="https://github.com/user-attachments/assets/0fc96b67-e483-4cb4-932f-ed01611dd3b6" />
@@ -180,6 +187,8 @@ Example: Returning different fields for id and name in one request, and returnin
 The client does not need to hardcode API URLs. Instead, it follows links provided by the server.
 The server dynamically provides navigation links only for actions relevant to that resource.
 Clients discover available operations through the response, instead of relying on fixed API documentation.
+
+***
 
 
 
