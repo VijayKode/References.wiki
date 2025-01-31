@@ -6,7 +6,7 @@ What is XSS?
 
 What is CORS?
 
-What makes Https safe instead of Https?
+What makes Https safe over Http?
 
 What is Rate Limiting and throttling?
 
