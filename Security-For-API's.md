@@ -55,15 +55,20 @@ Attacker submit a form with malicious code to a backend application, where it is
 
 **How to Prevent XSS?**
 
-Escape and Encode User Input (HTML.escape(), textContent instead of innerHTML).
+* Escape and Encode User Input (HTML.escape(), textContent instead of innerHTML).
 
-Use Content Security Policy (CSP) to block inline scripts.
+* Use Content Security Policy (CSP) to block inline scripts.
 
-Validate and Sanitize Inputs before inserting them into HTML.
+* Validate and Sanitize Inputs before inserting them into HTML.
 
-Enable Secure HTTP Headers (X-XSS-Protection, X-Content-Type-Options).
+* Enable Secure HTTP Headers (X-XSS-Protection, X-Content-Type-Options).
 
-Avoid Echoing User Input in Responses unless properly sanitized.
+* Avoid Echoing User Input in Responses unless properly sanitized.
+
+
+***
+## What is CORS?
+
 
 
 
