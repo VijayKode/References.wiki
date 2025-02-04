@@ -95,7 +95,8 @@ HTTPS is safer than HTTP because it adds encryption, authentication, and data in
 * SSL – Secure Sockets Layer
 * TLS – Transport Layer Security
 
-These are certificates, need to be installed in server if 
+These are certificates, need to be installed in server to make endpoints to https from http. SSL is outdated. TLS is new one.
+Application owner gets these certificates from Certificate Agents(e.g., Let's Encrypt, DigiCert, GlobalSign) and installs the same certificate in server.
 
 
 
