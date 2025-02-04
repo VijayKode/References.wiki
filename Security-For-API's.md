@@ -69,6 +69,16 @@ Attacker submit a form with malicious code to a backend application, where it is
 ***
 ## What is CORS?
 
+CORS is the policy set by Server to prevent loading its resources from a different domain. When CORS policy is set by the server, the browser does not load to load resources when request is originated from a different domain, other than allowed domain set by the server.
+
+CORS blocks response from a different domain, when a request is made by JavaScript (fetch, XmlHttpRequest).
+
+However CORS does not block all resources, few passive resources like <a href>, <img src> are allowed because they are not considered as potential risks which can steal the data.
+
+***
+
+
+
 
 
 
