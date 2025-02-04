@@ -91,6 +91,16 @@ HTTPS is safer than HTTP because it adds encryption, authentication, and data in
 
 **SEO & Trust Benefits** – Search engines like Google prioritize HTTPS websites, and browsers like Chrome warn users when visiting non-HTTPS sites, making HTTPS essential for credibility.
 
+## **What is SSL/TLS?**
+* SSL – Secure Sockets Layer
+* TLS – Transport Layer Security
+
+These are certificates, need to be installed in server if 
+
+
+
+
+
 
 
 
