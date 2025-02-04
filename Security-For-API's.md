@@ -77,6 +77,8 @@ However CORS does not block all resources, few passive resources like <a href>, 
 
 ***
 
+## What makes Https safe over Http?
+
 
 
 
