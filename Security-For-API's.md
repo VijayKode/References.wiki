@@ -79,6 +79,20 @@ However CORS does not block all resources, few passive resources like <a href>, 
 
 ## What makes Https safe over Http?
 
+HTTPS is safer than HTTP because it adds encryption, authentication, and data integrity through TLS (Transport Layer Security). Here’s why HTTPS is secure:
+
+**Encryption (Confidentiality)** – HTTPS encrypts the data between the client (browser) and the server using TLS. This prevents attackers from eavesdropping on sensitive information like login credentials, credit card details, and personal data.
+
+**Authentication** – HTTPS ensures that the website you are communicating with is the genuine one, not an imposter. This is done using SSL/TLS certificates issued by trusted Certificate Authorities (CAs).
+
+**Data Integrity** – HTTPS prevents data from being modified or tampered with during transmission. Any unauthorized changes to the data will make the communication invalid.
+
+**Protection Against Man-in-the-Middle (MITM) Attacks** – Since HTTPS encrypts communication, attackers on the same network (like public Wi-Fi) cannot intercept or alter the data.
+
+**SEO & Trust Benefits** – Search engines like Google prioritize HTTPS websites, and browsers like Chrome warn users when visiting non-HTTPS sites, making HTTPS essential for credibility.
+
+
+
 
 
 
