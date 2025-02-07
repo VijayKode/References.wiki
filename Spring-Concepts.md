@@ -1,0 +1,3 @@
+## Bean Factory Vs Application Context
+
+The [BeanFactory](http://www.springframework.org/docs/api/org/springframework/beans/factory/BeanFactory.html) provides an advanced configuration mechanism capable of managing beans (objects) of any nature, using potentially any kind of storage facility. The [ApplicationContext](http://www.springframework.org/docs/api/org/springframework/context/ApplicationContext.html) builds on top of the BeanFactory (it's a subclass) and adds other functionality such as easier integration with Springs AOP features
