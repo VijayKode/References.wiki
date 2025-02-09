@@ -10,10 +10,10 @@ Each bean definition is represented by the real interface org.springframework.be
 
 Beans can be created by bean factory in following ways:
 1) Constructor
-    ** <bean id="exampleBean" class="examples.ExampleBean"/> **
+    <bean id="exampleBean" class="examples.ExampleBean"/> 
 
 2) Via Static Factory method, where you can point to particular static method to create a bean.
-    **<bean id="exampleBean" class="examples.ExampleBean2" factory-method="createInstance"/>**
+    <bean id="exampleBean" class="examples.ExampleBean2" factory-method="createInstance"/>
 
 3) Via instance Factory method where you can point to particular method of a instance to create a bean.
-    **<bean id="exampleBean" factory-bean="myFactoryBean" factory-method="createInstance"/>**
+    <bean id="exampleBean" factory-bean="myFactoryBean" factory-method="createInstance"/>
