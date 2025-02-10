@@ -263,7 +263,7 @@ Clients discover API behavior dynamically, reducing dependency on hardcoded URLs
 Example: GET /orders/101 returns order details along with links to cancel or track the order.
 At Level 3, the API is fully RESTful, self-descriptive, and easy to evolve without breaking clients. 🚀
 
-What are diff http status codes?
+#What are diff http status codes?
 
 **1xx – Informational**
 
