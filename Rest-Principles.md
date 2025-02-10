@@ -265,6 +265,40 @@ At Level 3, the API is fully RESTful, self-descriptive, and easy to evolve witho
 
 What are diff http status codes?
 
+**1xx – Informational**
+
+**100 Continue** – The server has received the request headers, and the client should proceed to send the request body.
+**101 Switching Protocols** – The server is switching protocols as requested by the client.
+
+**2xx – Success**
+
+**200 OK** – The request was successful, and the server returned the requested data.
+**201 Created** – The request was successful, and a new resource was created.
+**202 Accepted** – The request has been received but is still being processed.
+**204 No Content** – The request was successful, but there is no response body.
+
+**3xx – Redirection**
+**301 Moved Permanently **– The requested resource has been permanently moved to a new URL.
+**302 Found** (Previously "Moved Temporarily") – The resource is temporarily at a different URL.
+**304 Not Modified** – The client’s cached version is still valid; no need to re-download.
+
+**4xx – Client Errors**
+
+**400 Bad Request **– The request is malformed or contains invalid syntax.
+**401 Unauthorized** – Authentication is required but not provided or is invalid.
+**403 Forbidden** – The server understands the request but refuses to authorize it.
+**404 Not Found** – The requested resource does not exist on the server.
+**405 Method Not Allowed** – The HTTP method used is not allowed for the requested resource.
+**409 Conflict **– The request conflicts with the current state of the resource (e.g., duplicate entries).
+**429 Too Many Requests** – The client has sent too many requests in a short period (rate limiting).
+
+**5xx – Server Errors**
+
+**500 Internal Server Error** – A generic server error occurred.
+**502 Bad Gateway **– The server received an invalid response from an upstream server.
+**503 Service Unavailable** – The server is overloaded or under maintenance.
+**504 Gateway Timeout** – The server didn’t get a response from an upstream server in time.
+
 
 
 
