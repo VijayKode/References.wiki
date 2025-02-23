@@ -17,3 +17,19 @@ Beans can be created by bean factory in following ways:
 
 3) Via instance Factory method where you can point to particular method of a instance to create a bean.
     (bean id="exampleBean" factory-bean="myFactoryBean" factory-method="createInstance"/)
+
+
+## Singleton and Prototype:
+
+* Singleton - only single shared among is maintained and managed, By default every bean is singleton
+* Prototype - just like new operator, not at all managed by spring.
+
+
+## Dependency Injection (Inversion of control): Bean itself looks at its dependencies and need not to be aware of how they were prepared.
+**Setter based:** Spring generally suggest this approach, because many times we don't need every property to be initialized.
+**Constructor based:** Used when you don't want to create objects with invalid state.
+
+
+
+
+
