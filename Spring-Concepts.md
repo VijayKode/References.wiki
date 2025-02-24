@@ -5,6 +5,8 @@ The **BeanFactory** provides an advanced configuration mechanism capable of mana
 **BeanFactory:** Resolves dependencies as lately as possible, means no issues at the time of preparing bean factory, but issues can occur later once bean is requested.
 **Application context:** Load dependencies asap, gives the visibility of misconfigurations at the time of preparing Application Context but at the cost of upfront time and memory.
 
+**Spring boot by default chooses ApplicationContext**
+
 One of Impl for BeanFactory is XmlBeanFactory and a xml file which contains beans definitions supplied as input file. 
 
 Each bean definition is represented by the real interface org.springframework.beans.factory.config.BeanDefinition.
