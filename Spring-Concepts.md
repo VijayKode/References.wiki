@@ -41,11 +41,15 @@ By Interacting with ApplicationContext or BeanFactory, BeanPostProcessors, Looku
 
 Autowiring modes:
 
-No --> User needs to prepare objects
-byName --> we can have multiple beans of same type with different names, By Using Qualifiers we can specify diff names.
-byType --> we can have exactly one type, if more than one and no primary beans mentioned, a fatal error will thrown.
-Constructor --> same as byType.
-autodetect --> Chooses constructor or byType through introspection of the bean class. If a default constructor is found, byType gets applied.
+**No** --> User needs to prepare objects
+
+**byName** --> we can have multiple beans of same type with different names, By Using Qualifiers we can specify diff names.
+
+**byType** --> we can have exactly one type, if more than one and no primary beans mentioned, a fatal error will thrown.
+
+**Constructor** --> same as byType.
+
+**autodetect** --> Chooses constructor or byType through introspection of the bean class. If a default constructor is found, byType gets applied.
 
 When you have two beans of the same type, with different names and you are not using the @Qualifier annotation in your client code, Spring will face an ambiguity in deciding which bean to inject. This is because there are multiple candidates of the same type, and none is specified to be preferred via the @Qualifier annotation or designated as @Primary.
 
