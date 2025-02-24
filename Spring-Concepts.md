@@ -31,12 +31,25 @@ Beans can be created by bean factory in following ways:
 Even though singleton has prototype dependency, singleton object has only one opportunity to set its properties.
 
 Is there any way to modify beans once created?
-By Interacting with ApplicationContext or BeanFactory, BeanPostProcessors
+
+By Interacting with ApplicationContext or BeanFactory, BeanPostProcessors, LookupMethod( container ability to override an abstract method to inject beans, mostly used when u request a singleton bean and u want to get new prototype instance which is a dependency of singleton bean.)
 
 
 ## Dependency Injection (Inversion of control): Bean itself looks at its dependencies and need not to be aware of how they were prepared.
 **Setter based:** Spring generally suggest this approach, because many times we don't need every property to be initialized.
 **Constructor based:** Used when you don't want to create objects with invalid state.
+
+Autowiring modes:
+
+No --> User needs to prepare objects
+byName --> we can have multiple beans of same type with different names, By Using Qualifiers we can specify diff names.
+byType --> we can have exactly one type, if more than one and no primary beans mentioned, a fatal error will thrown.
+Constructor --> same as byType.
+autodetect --> Chooses constructor or byType through introspection of the bean class. If a default constructor is found, byType gets applied.
+
+When you have two beans of the same type, with different names and you are not using the @Qualifier annotation in your client code, Spring will face an ambiguity in deciding which bean to inject. This is because there are multiple candidates of the same type, and none is specified to be preferred via the @Qualifier annotation or designated as @Primary.
+
+If none of the beans are marked as @Primary, Spring will not be able to automatically resolve the dependency injection by type alone, and will throw an exception such as **NoUniqueBeanDefinitionException** indicating that more than one bean of the required type is defined.
 
 
 
