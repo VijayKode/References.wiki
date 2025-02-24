@@ -40,7 +40,7 @@ By Interacting with ApplicationContext or BeanFactory, BeanPostProcessors, Looku
 
 **Constructor based:** Used when you don't want to create objects with invalid state.
 
-**Autowiring modes:**
+## Autowiring modes:
 
 **No** --> User needs to prepare objects
 
