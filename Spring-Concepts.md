@@ -60,6 +60,13 @@ When you have two beans of the same type, with different names and you are not u
 
 If none of the beans are marked as @Primary, Spring will not be able to automatically resolve the dependency injection by type alone, and will throw an exception such as **NoUniqueBeanDefinitionException** indicating that more than one bean of the required type is defined.
 
+How autowire works?
+
+**By Type:** Spring searches the application context for a bean that matches the expected type of the @Autowired element.
+
+* If exactly one bean of the target type exists, Spring injects that bean.
+* If more than one bean of that type exists, then Spring tries to target a bean by name if the name matches.
+
 ***
 
 ## LifeCycle Interfaces:
@@ -88,7 +95,7 @@ A class which implements the **BeanFactoryAware **interface is provided with a r
 
 ## BeanNameAware
 
-If a bean implements the org.springframework.beans.factory.BeanNameAware interface and is deployed in a BeanFactory, the BeanFactory will call the bean through this interface to inform the bean of the id it was deployed under. The callback will be Invoked after population of normal bean properties but **before** an init callback like InitializingBean's afterPropertiesSet or a custom init-method.
+If a bean implements the org.springframework.beans.factory.BeanNameAware interface and is deployed in a BeanFactory, the BeanFactory will call the bean through this interface **to inform the bean of the id** it was deployed under. The callback will be Invoked after population of normal bean properties but **before** an init callback like InitializingBean's afterPropertiesSet or a custom init-method.
 
 
 
