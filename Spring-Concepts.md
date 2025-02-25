@@ -64,6 +64,19 @@ If none of the beans are marked as @Primary, Spring will not be able to automati
 
 ## LifeCycle Interfaces:
 
+Spring provides several marker interfaces to change the behavior of your bean in the BeanFactory. They include **InitializingBean** and **DisposableBean**. Implementing these interfaces will result in the BeanFactory calling **afterPropertiesSet()** for the former and **destroy()** for the latter to allow the bean to perform certain actions upon initialization and destruction.
+
+Internally, Spring uses **BeanPostProcessors** to process any marker interfaces it can find and call the appropriate methods.
+
+<img width="322" alt="image" src="https://github.com/user-attachments/assets/817b5ca8-7bf7-47e0-8d22-81b380a3b6b4" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/f15056a1-97d4-4294-a8d6-e5dcfe06cd0b" />
+
+**Important note:** when deploying a bean in the prototype mode, the lifecycle of the bean changes slightly. By definition, Spring cannot manage the complete lifecycle of a non-singleton/prototype bean, since after it is created, it is given to the client and the container does not keep track of it at all any longer. You can think of Spring's role when talking about a non-singleton/prototype bean as a replacement for the 'new' operator. Any lifecycle aspects past that point have to be handled by the client.
+
+if a prototype object is implementing lifecycle interfaces, does bean factory calls lifecycle methods?
+
+
+
 
 
 
