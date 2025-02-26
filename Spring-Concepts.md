@@ -97,6 +97,55 @@ A class which implements the **BeanFactoryAware **interface is provided with a r
 
 If a bean implements the org.springframework.beans.factory.BeanNameAware interface and is deployed in a BeanFactory, the BeanFactory will call the bean through this interface **to inform the bean of the id** it was deployed under. The callback will be Invoked after population of normal bean properties but **before** an init callback like InitializingBean's afterPropertiesSet or a custom init-method.
 
+BeanFactory (Interface):
+A **BeanFactory** is essentially nothing more than the interface for an advanced factory capable of maintaining a registry of different beans and their dependencies.
+
+The BeanFactory interface has only five methods for clients to call:
+
+* boolean containsBean(String)
+* Object getBean(String)
+* Object getBean(String,Class)
+* boolean isSingleton(String)
+* String[] getAliases(String)
+
+## Customizing beans with BeanPostProcessors
+
+A bean post-processor is a java class which implements the **BeanPostProcessor** interface, which consists of two callback methods. When such a class is registered as a post-processor with the BeanFactory, for each bean instance that is created by the BeanFactory, the post-processor will get a callback from the BeanFactory before any initialization methods (**afterPropertiesSet** and any declared **init** method) are called, and also afterwords.
+
+postProcessBeforeInitialization(Object bean, String beanName); 
+
+postProcessAfterInitialization(Object bean, String beanName);
+
+## Introduction to the ApplicationContext:
+
+* BeanFactory --> is More onto framework oriented style.
+* ApplicationContext -> is More onto declarative style.
+
+ApplicationContext is an interface present in context package, ApplicationContext extends BeanFactory by adding few feature like
+
+**MessageSource** --> For internationalisation, ApplicationContext extends MessageSource interface. it can load message from properties file in a specific locale, how messages are defined.
+
+**Propagating Events** --> By Using ApplicationEvent and ApplicationListener interfaces. ApplicationContext can propagate events to all beans those implements ApplicationListener. The default events include:
+
+**ContextRefreshedEvent** -->	Event published when the ApplicationContext is initialized or refreshed. Initialized here means that all beans are loaded, singletons are pre-instantiated and the ApplicationContext is ready for use
+
+**ContextClosedEvent** --> Event published when the ApplicationContext is closed, using the close() method on the ApplicationContext. Closed here means that singletons are destroyed
+
+**RequestHandledEvent** --> A web-specific event telling all beans that a HTTP request has been serviced (i.e. this will be published after the request has been finished). _Note that this event is only applicable for web applications using Spring's DispatcherServlet._
+
+_Note: CustomEvents can also be defined, but those should be published manually by using ApplicationPublisher interface._
+
+<img width="313" alt="image" src="https://github.com/user-attachments/assets/cec450b3-bc09-4d01-9d7b-cd6aafd43de0" />
+<img width="359" alt="image" src="https://github.com/user-attachments/assets/d54c2c57-51ab-4307-987d-17292e3b15f4" />
+<img width="440" alt="image" src="https://github.com/user-attachments/assets/d6349463-13a1-46e1-a273-5d249d357fa2" />
+
+
+
+
+
+
+
+
 
 
 
