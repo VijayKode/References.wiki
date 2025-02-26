@@ -83,7 +83,7 @@ Internally, Spring uses **BeanPostProcessors** to process any marker interfaces 
 
 **Important note:** when deploying a bean in the prototype mode, the lifecycle of the bean changes slightly. By definition, Spring cannot manage the complete lifecycle of a non-singleton/prototype bean, since after it is created, it is given to the client and the container does not keep track of it at all any longer. You can think of Spring's role when talking about a non-singleton/prototype bean as a replacement for the 'new' operator. Any lifecycle aspects past that point have to be handled by the client.
 
-### If a prototype object is implementing lifecycle interfaces, does bean factory calls lifecycle methods?
+**If a prototype object is implementing lifecycle interfaces, does bean factory calls lifecycle methods?**
 
 BeanFactory does call initializing methods and other callbacks before returning to caller and later it wont manages lifecycle and hence it does not call destroy method or custom destroy method, it is caller responsibility to manage the bean.
 
@@ -91,7 +91,7 @@ BeanFactory does call initializing methods and other callbacks before returning 
 
 *Aware interfaces are there to make components self-aware about themselves in Spring framework.
 
-A class which implements the **BeanFactoryAware **interface is provided with a reference to the BeanFactory that created it.  Primarily this would consist of programmatic retrieval of other beans. It should generally be avoided, since it couples the code to Spring, and does not follow the Inversion of Control style, where collaborators are provided to beans as properties.
+A class which implements the **BeanFactoryAware** interface is provided with a reference to the BeanFactory that created it.  Primarily this would consist of programmatic retrieval of other beans. It should generally be avoided, since it couples the code to Spring, and does not follow the Inversion of Control style, where collaborators are provided to beans as properties.
 
 <img width="410" alt="image" src="https://github.com/user-attachments/assets/9d82c882-2c54-448b-be99-b7cd6dd490d6" />
 
