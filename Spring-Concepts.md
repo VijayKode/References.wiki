@@ -100,7 +100,7 @@ A class which implements the **BeanFactoryAware** interface is provided with a r
 
 If a bean implements the org.springframework.beans.factory.BeanNameAware interface and is deployed in a BeanFactory, the BeanFactory will call the bean through this interface **to inform the bean of the id** it was deployed under. The callback will be Invoked after population of normal bean properties but **before** an init callback like InitializingBean's afterPropertiesSet or a custom init-method.
 
-BeanFactory (Interface):
+## BeanFactory (Interface):
 A **BeanFactory** is essentially nothing more than the interface for an advanced factory capable of maintaining a registry of different beans and their dependencies.
 
 The BeanFactory interface has only five methods for clients to call:
