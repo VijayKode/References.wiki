@@ -165,3 +165,35 @@ Maven contain build phases and each phase can have zero or more goals. We can al
 Build Phase: A sequence of steps executed in order (e.g., compile, test, package).
 Goal: A specific task executed during a phase (e.g., compiler:compile, surefire:test, jar:jar, deploy:deploy).
 
+**Scopes:**
+
+**1. Compile (Default)**
+
+Available in all phases: compile, test, runtime.
+Used for libraries required in both compilation and execution.
+
+**2. Provided**
+
+Needed at compile time, but not included in the final package.
+The runtime environment provides this dependency (e.g., Servlet API for web apps).
+
+**3. Runtime**
+
+Not needed for compilation, but required at runtime.
+Common use case: JDBC drivers, logging frameworks.
+
+**4. Test**
+
+Used only for testing (JUnit, Mockito, etc.).
+Not included in production builds.
+
+**5. System**
+
+Similar to provided, but requires an explicit local JAR file.
+Not recommended (breaks Maven dependency management).
+
+**6. Import (For BOM - Bill of Materials)**
+
+Used in <dependencyManagement> to import dependency versions from a BOM (Bill of Materials).
+Ensures version consistency across multiple dependencies.
+
