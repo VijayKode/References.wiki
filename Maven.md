@@ -1,5 +1,6 @@
 # Maven Interview Notes
 
+
 ## **Basic Maven Questions**
 
 ### **1. What is Maven, and how does it simplify Java project management?**  
@@ -155,4 +156,7 @@ Run with:
 ```sh
 mvn clean package -Pdev
 ```
+
+Notes:
+Maven contain build phases and each phase can have zero or more goals. We can also attach custom goals to each phase.
 
