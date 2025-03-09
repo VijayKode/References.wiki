@@ -160,3 +160,9 @@ mvn clean package -Pdev
 Notes:
 Maven contain build phases and each phase can have zero or more goals. We can also attach custom goals to each phase.
 
+Difference between Build Phase and Goal?
+
+Build Phase: A sequence of steps executed in order (e.g., compile, test, package).
+
+Goal: A specific task executed during a phase (e.g., compiler:compile, surefire:test, jar:jar, deploy:deploy).
+
