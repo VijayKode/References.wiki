@@ -13,37 +13,8 @@ Requires explicit plugin versions | Supports dependency version locking
 XML structure can be verbose | Concise and scriptable syntax
 
 
-<p>📌 <strong>Run JaCoCo Coverage Report:</strong></p>
-<pre><code class="language-sh">./gradlew jacocoTestReport
-</code></pre>
-<h2>🔍 <strong>SonarQube (Static Code Analysis Tool)</strong></h2>
-<ul>
-<li>SonarQube provides <strong>code quality analysis</strong>, detecting <strong>bugs, security vulnerabilities, and code smells</strong>.</li>
-<li>Works with <strong>JaCoCo</strong> for test coverage reports.</li>
-</ul>
-<h3>🔄 <strong>JaCoCo + SonarQube = Complete Code Analysis Solution ✅</strong></h3>
-<ol>
-<li><strong>JaCoCo</strong> → Measures <strong>test coverage</strong>.</li>
-<li><strong>SonarQube</strong> → Analyzes <strong>code quality</strong> + includes JaCoCo reports.</li>
-</ol>
-<p>📌 <strong>SonarQube Configuration in <code inline="">build.gradle.kts</code></strong></p>
-<pre><code class="language-gradle">plugins {
-    id 'java'
-    id 'jacoco'
-    id 'org.sonarqube' version '4.0.0.2929'
-}
-
-sonar {
-    properties {
-        property "sonar.projectKey", "my_project"
-        property "sonar.host.url", "http://localhost:9000"
-        property "sonar.jacoco.reportPaths", file("${buildDir}/jacoco/test.exec")
-    }
-}
-</code></pre>
-<p>📌 <strong>Run Analysis:</strong></p>
-<pre><code class="language-sh">./gradlew test jacocoTestReport sonarqube
-</code></pre>
+<hr>
+<p>✅ <strong>This setup ensures reliable builds with enforced code quality and test coverage!</strong> 🚀</p>
 <hr>
 <h2>🎤 <strong>Interview Questions and Answers</strong></h2>
 <p>1️⃣ <strong>What is the main difference between Maven and Gradle?</strong></p>
@@ -54,9 +25,9 @@ sonar {
 <ul>
 <li>Initialization, Configuration, and Execution.</li>
 </ul>
-<p>3️⃣ <strong>What is the difference between a goal in Maven and a task in Gradle?</strong></p>
+<p>3️⃣ <strong>What is the difference between <code inline="">tasks.named("test") {}</code> and <code inline="">test {}</code>?</strong></p>
 <ul>
-<li>A Maven goal is tied to a phase in the build lifecycle, while a Gradle task is independent and can be executed at any time.</li>
+<li><code inline="">tasks.named("test") {}</code> modifies an existing test task, while <code inline="">test {}</code> defines a new test configuration.</li>
 </ul>
 <p>4️⃣ <strong>How does JaCoCo integrate with SonarQube?</strong></p>
 <ul>
@@ -66,13 +37,14 @@ sonar {
 <ul>
 <li>Using <code inline="">dependencies { implementation "group:artifact:version" }</code>.</li>
 </ul>
+<p>6️⃣ <strong>What is the purpose of the Gradle Wrapper?</strong></p>
+<ul>
+<li>It ensures that all users and CI environments use the same Gradle version.</li>
+</ul>
 <hr>
 <h2>📝 Notes</h2>
 <ul>
-<li>Gradle supports incremental builds for efficiency.</li>
-<li>Parallel execution improves build speed.</li>
-<li>SonarQube helps maintain code quality.</li>
-<li>Gradle Wrapper ensures version consistency.</li>
+<li>Add any additional key points or observations here.</li>
 </ul></body></html><!--EndFragment-->
 </body>
 </html>
