@@ -178,6 +178,47 @@ ExecutorService executor = new ThreadPoolExecutor(
 ```
 
 ---
+# Queues Used in Different Executors in Java
+
+## 1. FixedThreadPool (`Executors.newFixedThreadPool(n)`)
+- **Queue Type:** `LinkedBlockingQueue<Runnable>` (Unbounded)
+- **Behavior:**
+  - Stores tasks in a queue if all threads are busy.
+  - May cause high memory usage if too many tasks are queued.
+
+## 2. CachedThreadPool (`Executors.newCachedThreadPool()`)
+- **Queue Type:** `SynchronousQueue<Runnable>` (No capacity)
+- **Behavior:**
+  - No queueing, tasks are directly handed off to worker threads.
+  - If no idle threads are available, a **new thread** is created.
+
+## 3. SingleThreadExecutor (`Executors.newSingleThreadExecutor()`)
+- **Queue Type:** `LinkedBlockingQueue<Runnable>` (Unbounded)
+- **Behavior:**
+  - Only **one thread** executes tasks sequentially.
+  - Ensures **tasks execute in order (FIFO).**
+
+## 4. ScheduledThreadPool (`Executors.newScheduledThreadPool(n)`)
+- **Queue Type:** `DelayedWorkQueue`
+- **Behavior:**
+  - Stores tasks based on **scheduled execution time**.
+  - Used for **delayed and periodic task execution**.
+
+## 5. Work-Stealing Pool (`Executors.newWorkStealingPool()`)
+- **Queue Type:** `ForkJoinPool` (Deque per thread)
+- **Behavior:**
+  - Each worker has its **own deque (double-ended queue)**.
+  - Idle threads **steal tasks** from other threads.
+  - Optimized for **parallel processing**.
+
+## 🔹 **Key Takeaways**
+- **Use `FixedThreadPool`** when you want to limit threads and queue tasks.
+- **Use `CachedThreadPool`** for short-lived, bursty tasks (no queueing).
+- **Use `SingleThreadExecutor`** for strict sequential execution.
+- **Use `ScheduledThreadPool`** for periodic or delayed tasks.
+- **Use `Work-Stealing Pool`** for parallel task execution.
+
+---
 
 ## 7. Interview Questions on Executor Framework
 
