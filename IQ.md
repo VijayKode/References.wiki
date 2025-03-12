@@ -121,6 +121,106 @@
 10. How does annotation-based configuration work in Spring IoC?
 
 ---
+# Engineering Best Practices
+
+## Code Quality & Maintainability
+- What are the key principles of clean code, and why are they important?
+- How do you ensure code maintainability in a large-scale system?
+- What is the role of design patterns in software development?
+- How do you handle technical debt in an ongoing project?
+- How do you enforce code quality standards in a development team?
+- How do you manage performance optimization in software development?
+- What is the significance of automated testing in engineering best practices?
+- What are the benefits and challenges of pair programming?
+- How do you ensure security best practices in software development?
+- What is the importance of proper version control strategies?
+
+# Product Quality Assurance
+
+## Testing & QA Strategies
+- What are the different types of software testing, and how do they differ?
+- How do you measure software quality effectively?
+- What is the role of a QA engineer in the software development life cycle?
+- How do you implement shift-left testing in Agile development?
+- What are some key factors in writing effective test cases?
+- How do you ensure non-functional requirements (performance, security, usability) are met?
+- How do you handle regression testing in a CI/CD pipeline?
+- What tools are commonly used for performance testing, and how do they work?
+- How do you manage and track software defects in a development project?
+- What is the role of automated testing vs. manual testing in QA?
+
+# Microservice System
+
+## Microservices Architecture
+- What are the advantages and disadvantages of microservices over monolithic architecture?
+- How do microservices communicate with each other efficiently?
+- What are the best practices for designing APIs in a microservices architecture?
+- How do you handle distributed transactions in microservices?
+- What are some strategies for managing inter-service communication failures?
+- How do you ensure data consistency across microservices?
+- What role do service discovery and load balancing play in microservices?
+- How do you implement security in a microservice-based system?
+- What are the key considerations for deploying microservices at scale?
+- How do you monitor and debug a distributed microservices system?
+
+# Cloud-Native Architecture
+
+## Cloud-Native Best Practices
+- What are the key characteristics of cloud-native applications?
+- How do containers and Kubernetes improve cloud-native applications?
+- What is the role of serverless computing in cloud-native development?
+- How do you design cloud-native applications for high availability?
+- What are the best practices for managing state in cloud-native applications?
+- How do you handle security and compliance in cloud-native applications?
+- What are the challenges of migrating legacy applications to a cloud-native architecture?
+- How do you implement auto-scaling in a cloud-native system?
+- What monitoring and logging strategies work best for cloud-native applications?
+- How do you optimize cost while running cloud-native applications?
+
+# Software Life Cycle
+
+## Software Development Phases
+- What are the main phases of the software development life cycle (SDLC)?
+- How does Agile differ from the traditional Waterfall model in SDLC?
+- What is the significance of requirements gathering in SDLC?
+- How do you ensure continuous integration and continuous delivery (CI/CD) in SDLC?
+- What role does DevOps play in modern software life cycles?
+- How do you manage risks throughout the software development life cycle?
+- What are some key challenges in the maintenance phase of SDLC?
+- How do you balance speed and quality in software development?
+- What is the role of testing at different stages of the software life cycle?
+- How does feedback loop integration improve the software development process?
+
+# Development Process
+
+## Software Development Practices
+- What are the key components of a successful software development process?
+- How do Agile and Scrum improve software development efficiency?
+- What is the role of version control in the development process?
+- How do you ensure effective collaboration between developers and stakeholders?
+- What are the common pitfalls in software development, and how can they be avoided?
+- How do you implement code reviews effectively?
+- What is the importance of documentation in the development process?
+- How do you manage dependencies in a large software project?
+- What role does refactoring play in software development?
+- How do you ensure that development aligns with business goals?
+
+# Deployment Strategies
+
+## Deployment & Release Management
+- What are the different deployment strategies for software applications?
+- How does blue-green deployment help in reducing downtime?
+- What is canary deployment, and when should it be used?
+- How do feature flags improve deployment flexibility?
+- What are the challenges of rolling deployments?
+- How do you implement zero-downtime deployments?
+- How does infrastructure as code (IaC) improve deployment efficiency?
+- What role does observability play in deployment strategies?
+- What are the best practices for rollback strategies in production?
+- How do you ensure security and compliance in software deployment?
+
+
+---
 
 This document serves as a structured set of key questions for learning and reference across Java, Spring, AWS, Kubernetes, Design Patterns, Testing, Agile, Web Services, and more. Use it as a study guide or a GitHub wiki entry to keep track of important concepts!
 
