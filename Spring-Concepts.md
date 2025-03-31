@@ -1,6 +1,6 @@
 ## Bean Factory Vs Application Context
 
-The **BeanFactory** provides an advanced configuration mechanism capable of managing beans (objects) of any nature, using potentially any kind of storage facility. The **ApplicationContext** builds on top of the BeanFactory (it's a subclass) and adds other functionality such as easier integration with Springs AOP features and few more.
+The **BeanFactory** provides an advanced configuration mechanism capable of managing beans (objects) of any nature, using potentially any kind of storage facility. The **ApplicationContext** builds on top of the BeanFactory and adds other functionality such as easier integration with Springs AOP features and few more.
 
 **BeanFactory:** Resolves dependencies as lately as possible, means no issues at the time of preparing bean factory, but issues can occur later once bean is requested.
 **Application context:** Load dependencies asap, gives the visibility of misconfigurations at the time of preparing Application Context but at the cost of upfront time and memory.
