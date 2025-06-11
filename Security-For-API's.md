@@ -73,7 +73,10 @@ CORS is the policy set by Server to prevent loading its resources from a differe
 
 CORS blocks response from a different domain, when a request is made by JavaScript (fetch, XmlHttpRequest).
 
-However CORS does not block all resources, few passive resources like <a href>, <img src> are allowed because they are not considered as potential risks which can steal the data.
+However CORS does not block all resources, few passive resources like are allowed because they are not considered as potential risks which can steal the data.
+
+
+https://aws.amazon.com/what-is/cross-origin-resource-sharing/?nc1=h_ls
 
 ***
 
